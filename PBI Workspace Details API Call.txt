@@ -1,0 +1,14 @@
+import requests
+import json
+
+url = "https://api.powerbi.com/v1.0/myorg/groups/3ed3bedf-87be-4923-8050-82a54d2c32a0"
+
+payload = {}
+headers = {
+  'Content-Type': 'application/json',
+  'Authorization': '••••••'
+}
+
+response = requests.request("GET", url, headers=headers, data=payload)
+
+print(response.text)
